@@ -9,9 +9,10 @@ Projeto desenvolvido na Unidade Curricular de Versionamento (SENAI).
 
 ## Tecnologias que Conheço
 1. Lógica de Programação
-2. Git & GitHub
+2. HTML5 & CSS3
+3. Git & GitHub
 
 ## Checklist do Projeto
 - [x] Configuração do repositório e `.gitignore`
-- [x] Estrutura inicial do projeto
+- [x] Estrutura inicial HTML e CSS
 - [ ] Página de contato
