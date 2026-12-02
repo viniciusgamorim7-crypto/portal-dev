@@ -3,13 +3,13 @@
 Projeto desenvolvido na Unidade Curricular de Versionamento (SENAI).
 
 ## Sobre Mim
-* **Nome:** Vinicius Gomes
-* **Curso:** Técnico em Desenvolvimento de Sistemas
+* **Nome:** Vinicius Gomes Vasconcelos de Amorim
+* **Curso:** Técnico em Informatica para Interntet
 * **Interesses:** Desenvolvimento Web, Banco de Dados e Automação
 
 ## Tecnologias que Conheço
-1. HTML5 & CSS3
-2. Lógica de Programação
+1. Lógica de Programação
+2. HTML5 & CSS3
 3. Git & GitHub
 
 ## Checklist do Projeto
