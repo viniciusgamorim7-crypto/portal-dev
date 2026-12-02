@@ -3,7 +3,7 @@
 Projeto desenvolvido na Unidade Curricular de Versionamento (SENAI).
 
 ## Sobre Mim
-* **Nome:** Vinicius Gomes
+* **Nome:** Vinicius Gomes Vasconcelos de Amorim
 * **Curso:** Técnico em Informatica para Interntet
 * **Interesses:** Desenvolvimento Web, Banco de Dados e Automação
 
