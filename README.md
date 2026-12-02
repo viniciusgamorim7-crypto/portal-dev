@@ -9,7 +9,7 @@ Projeto desenvolvido na Unidade Curricular de Versionamento (SENAI).
 
 ## Tecnologias que Conheço
 1. Lógica de Programação
-2. HTML5 & CSS3
+2. HTML5 & CSS3: em aprendizado
 3. Git & GitHub
 
 ## Checklist do Projeto
